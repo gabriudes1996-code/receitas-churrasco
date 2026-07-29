@@ -21,8 +21,25 @@
   </style>
   <script async defer data-utmify-prevent-subids="true" data-utmify-prevent-xcod-sck="true" src="https://cdn.utmify.com.br/scripts/utms/latest.js"></script>
   <script>window.pixelId="69ffeb9cc959a7a6ac29bff5";var a=document.createElement("script");a.async=true;a.defer=true;a.src="https://cdn.utmify.com.br/scripts/pixel/pixel.js";document.head.appendChild(a);</script>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window,document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1584694229674448');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
 </head>
 <body>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1584694229674448&ev=PageView&noscript=1"
+  alt=""></noscript>
   <div class="offerbar">Oferta especial • Livro digital com acesso imediato</div>
   <nav class="nav"><div class="wrap"><a class="brand" href="#inicio">Mestre do <span>Churrasco</span></a><div class="navlinks"><a href="#conteudo">O que você recebe</a><a href="#bonus">Bônus</a><a href="#duvidas">Dúvidas</a><a class="btn" href="#oferta">Quero o eBook</a></div></div></nav>
 
@@ -48,5 +65,17 @@
 
   <footer><div class="wrap footer-row"><div class="brand">Mestre do <span>Churrasco</span></div><div>© 2026 • Livro digital de receitas para churrasco</div></div></footer>
   <a class="mobile-buy" href="https://pay.cakto.com.br/7jhkdcn_987139" target="_blank" rel="noopener noreferrer">QUERO O EBOOK POR R$ 12,97</a>
+  <script>
+    document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(link) {
+      link.addEventListener('click', function() {
+        fbq('track', 'InitiateCheckout', {
+          content_name: 'Mestre do Churrasco',
+          content_type: 'product',
+          value: 12.97,
+          currency: 'BRL'
+        });
+      });
+    });
+  </script>
 </body>
 </html>
